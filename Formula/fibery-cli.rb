@@ -5,21 +5,21 @@
 class FiberyCli < Formula
   desc "CLI for Fibery — query, create, comment and attach from a shell"
   homepage "https://github.com/iamnikolie/fibery-cli"
-  version "0.4.0"
+  version "0.4.1"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/iamnikolie/fibery-cli/releases/download/v0.4.0/fibery-cli_0.4.0_darwin_amd64.tar.gz"
-      sha256 "83bceeb16665ed4019d4bba2b1015101f84583eda3365cf0feb6ee237ead2907"
+      url "https://github.com/iamnikolie/fibery-cli/releases/download/v0.4.1/fibery-cli_0.4.1_darwin_amd64.tar.gz"
+      sha256 "a54e01bc98c5e09383561caa0ec391785fbc3750fb4945c26d406d7d21c9baf3"
 
       define_method(:install) do
         bin.install "fibery"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/iamnikolie/fibery-cli/releases/download/v0.4.0/fibery-cli_0.4.0_darwin_arm64.tar.gz"
-      sha256 "0edfd0dc14dab2390a049a3e03ffb40b8bd52f7a34f4f16629ced88f3371bd82"
+      url "https://github.com/iamnikolie/fibery-cli/releases/download/v0.4.1/fibery-cli_0.4.1_darwin_arm64.tar.gz"
+      sha256 "4e1b0661fed2ed79990d142a10ed4608700e5d6700a44636a3f45f7755c5292f"
 
       define_method(:install) do
         bin.install "fibery"
@@ -29,15 +29,15 @@ class FiberyCli < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/iamnikolie/fibery-cli/releases/download/v0.4.0/fibery-cli_0.4.0_linux_amd64.tar.gz"
-      sha256 "42ef94ace33a38bc62325bbb85d02264ee8013cdb1711a748a05c56fd2495e7b"
+      url "https://github.com/iamnikolie/fibery-cli/releases/download/v0.4.1/fibery-cli_0.4.1_linux_amd64.tar.gz"
+      sha256 "c31800491bd957169565c55803cc63b69782b6b1866f2ba59130ea32b16dddde"
       define_method(:install) do
         bin.install "fibery"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/iamnikolie/fibery-cli/releases/download/v0.4.0/fibery-cli_0.4.0_linux_arm64.tar.gz"
-      sha256 "c41001dfc5b4ae0222f78b5f4fa3c2316dd8dd98a6e59a2cbad7b4d7fce422fe"
+      url "https://github.com/iamnikolie/fibery-cli/releases/download/v0.4.1/fibery-cli_0.4.1_linux_arm64.tar.gz"
+      sha256 "1e6b4001719665644f160f667c3597eb67d82129db712770e27938221a2e0a78"
       define_method(:install) do
         bin.install "fibery"
       end
