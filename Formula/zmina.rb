@@ -5,23 +5,23 @@
 class Zmina < Formula
   desc "Long-lived Claude Code role sessions in tmux, kept up by a ticker, with one dispatcher that never sleeps"
   homepage "https://github.com/iamnikolie/zmina"
-  version "0.13.1"
+  version "0.14.1"
   license "MIT"
 
   depends_on "tmux"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/iamnikolie/zmina/releases/download/v0.13.1/zmina_0.13.1_darwin_amd64.tar.gz"
-      sha256 "1d004b1016d46d63d317017606f04c496b00784d0df0f2e69a608b87211fd121"
+      url "https://github.com/iamnikolie/zmina/releases/download/v0.14.1/zmina_0.14.1_darwin_amd64.tar.gz"
+      sha256 "df08feffa0d9698474be872e670609fc766ca320ead1e5de6e924ac447f64c03"
 
       define_method(:install) do
         bin.install "zmina"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/iamnikolie/zmina/releases/download/v0.13.1/zmina_0.13.1_darwin_arm64.tar.gz"
-      sha256 "f5cfc01a0e6bb35b44e3369e5ba16608c700c9303fa396fa9256f89985cfbf3d"
+      url "https://github.com/iamnikolie/zmina/releases/download/v0.14.1/zmina_0.14.1_darwin_arm64.tar.gz"
+      sha256 "514f0e00d24929af3eb14510955f5ae94b5b7d04806e4a53d4e22388a115f8d2"
 
       define_method(:install) do
         bin.install "zmina"
@@ -31,15 +31,15 @@ class Zmina < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/iamnikolie/zmina/releases/download/v0.13.1/zmina_0.13.1_linux_amd64.tar.gz"
-      sha256 "d6720fd7e14eeaeb835aeb1ef0029be55a08c4a81c6cd525a6334411e8563d17"
+      url "https://github.com/iamnikolie/zmina/releases/download/v0.14.1/zmina_0.14.1_linux_amd64.tar.gz"
+      sha256 "f6de8e5dd88be9efd68992eea31bad367f0291bbedbf56aa4e363408bd590758"
       define_method(:install) do
         bin.install "zmina"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/iamnikolie/zmina/releases/download/v0.13.1/zmina_0.13.1_linux_arm64.tar.gz"
-      sha256 "c09852fb3c58c47d656c84dbe8a78d03b6ebcb11ecba75057d98a34b59e005ce"
+      url "https://github.com/iamnikolie/zmina/releases/download/v0.14.1/zmina_0.14.1_linux_arm64.tar.gz"
+      sha256 "7a9099a89b373293347dc0737d6842475a485e427925565c570bcb7b1b70e61d"
       define_method(:install) do
         bin.install "zmina"
       end
