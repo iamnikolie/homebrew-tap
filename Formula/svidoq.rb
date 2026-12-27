@@ -5,21 +5,21 @@
 class Svidoq < Formula
   desc "Read-only SQL for agents — parsed allowlist plus a read-only transaction"
   homepage "https://github.com/iamnikolie/svidoq"
-  version "0.4.0"
+  version "0.5.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/iamnikolie/svidoq/releases/download/v0.4.0/svidoq_0.4.0_darwin_amd64.tar.gz"
-      sha256 "0ed8c1d44346f669cdafa2eecd44d404ea8b8ff0f72e44fdd95b21c5aabbe6f1"
+      url "https://github.com/iamnikolie/svidoq/releases/download/v0.5.0/svidoq_0.5.0_darwin_amd64.tar.gz"
+      sha256 "9283790ee11e7899851cb9810cd74d452420581bb3d7efeea460c80d662fdc4d"
 
       define_method(:install) do
         bin.install "svidoq"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/iamnikolie/svidoq/releases/download/v0.4.0/svidoq_0.4.0_darwin_arm64.tar.gz"
-      sha256 "b06cb97deba30c58d6d8d68668d364a51c7c3a6217155ec420e7812082146a05"
+      url "https://github.com/iamnikolie/svidoq/releases/download/v0.5.0/svidoq_0.5.0_darwin_arm64.tar.gz"
+      sha256 "d14ceb0729b8b18c7182d7c99170c7a826d368a754bb525e4957d50992d66750"
 
       define_method(:install) do
         bin.install "svidoq"
@@ -29,15 +29,15 @@ class Svidoq < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/iamnikolie/svidoq/releases/download/v0.4.0/svidoq_0.4.0_linux_amd64.tar.gz"
-      sha256 "e877369f7851a066196fffa17368efec2f07a23eb22e80ad7af575c8519eeb81"
+      url "https://github.com/iamnikolie/svidoq/releases/download/v0.5.0/svidoq_0.5.0_linux_amd64.tar.gz"
+      sha256 "cb6f63bda47d422603d5ddd5942361f0a1868aac2e634e232d5f6896557916b3"
       define_method(:install) do
         bin.install "svidoq"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/iamnikolie/svidoq/releases/download/v0.4.0/svidoq_0.4.0_linux_arm64.tar.gz"
-      sha256 "5a28977fc51bb7b68c0f431feead398b72987277eebfcaf1ec84f6d58542e08a"
+      url "https://github.com/iamnikolie/svidoq/releases/download/v0.5.0/svidoq_0.5.0_linux_arm64.tar.gz"
+      sha256 "02cbfcfe0ae79c79049c9ccffa6d5e6d27a8be6c3a1787804cb5799f43666242"
       define_method(:install) do
         bin.install "svidoq"
       end
