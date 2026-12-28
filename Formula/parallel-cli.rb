@@ -5,21 +5,21 @@
 class ParallelCli < Formula
   desc "Agent-facing CLI for the Parallel web API (search, extract, tasks, FindAll)"
   homepage "https://github.com/iamnikolie/parallel-cli"
-  version "0.1.0"
+  version "0.2.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/iamnikolie/parallel-cli/releases/download/v0.1.0/parallel-cli_0.1.0_darwin_amd64.tar.gz"
-      sha256 "6947e726623896315b19bed5d347a8aee055b54f964380532c2f1ac6221b62a0"
+      url "https://github.com/iamnikolie/parallel-cli/releases/download/v0.2.0/parallel-cli_0.2.0_darwin_amd64.tar.gz"
+      sha256 "146edcc12beb0db10f92b86e48ba5acd80bf903ee600378dafca62281e96c086"
 
       define_method(:install) do
         bin.install "para"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/iamnikolie/parallel-cli/releases/download/v0.1.0/parallel-cli_0.1.0_darwin_arm64.tar.gz"
-      sha256 "c7d24d0429d55de87e5af5aa3e870dfee00e79d08ce3a037b0842fed586f3ef7"
+      url "https://github.com/iamnikolie/parallel-cli/releases/download/v0.2.0/parallel-cli_0.2.0_darwin_arm64.tar.gz"
+      sha256 "68c610fbcc6a33ddb7e20e7498c5b96a85bd07cbe2deb4dda9c53b3d3be4667b"
 
       define_method(:install) do
         bin.install "para"
@@ -29,15 +29,15 @@ class ParallelCli < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/iamnikolie/parallel-cli/releases/download/v0.1.0/parallel-cli_0.1.0_linux_amd64.tar.gz"
-      sha256 "717862e051555669376efd9ce8c7315dc030a52e1fc1f506f03a650285f8fec7"
+      url "https://github.com/iamnikolie/parallel-cli/releases/download/v0.2.0/parallel-cli_0.2.0_linux_amd64.tar.gz"
+      sha256 "c416e737147d87e97e9948feb53d39fc6af0cec924fd35d256926a9fed392637"
       define_method(:install) do
         bin.install "para"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/iamnikolie/parallel-cli/releases/download/v0.1.0/parallel-cli_0.1.0_linux_arm64.tar.gz"
-      sha256 "7562e65391a38c7665da5b01bf95ea7f66caea8ed260f4eef81e15fae36d42ae"
+      url "https://github.com/iamnikolie/parallel-cli/releases/download/v0.2.0/parallel-cli_0.2.0_linux_arm64.tar.gz"
+      sha256 "b80d08af527535ef651f3ffe6965d58bc18845ecab25ba7d548b77c946f2690e"
       define_method(:install) do
         bin.install "para"
       end
