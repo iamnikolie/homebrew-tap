@@ -5,21 +5,21 @@
 class ExaCli < Formula
   desc "Agent-facing CLI for the Exa search API"
   homepage "https://github.com/iamnikolie/exa-cli"
-  version "0.2.0"
+  version "0.2.1"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/iamnikolie/exa-cli/releases/download/v0.2.0/exa-cli_0.2.0_darwin_amd64.tar.gz"
-      sha256 "311264a1b8e988245540f8b4f73c4df43ac4d511d8c0264a478488ecea1cc476"
+      url "https://github.com/iamnikolie/exa-cli/releases/download/v0.2.1/exa-cli_0.2.1_darwin_amd64.tar.gz"
+      sha256 "23b49f39b1e4369b3ee018896e418b807810e0001cf16e5fb85af4acf53e1a54"
 
       define_method(:install) do
         bin.install "exa"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/iamnikolie/exa-cli/releases/download/v0.2.0/exa-cli_0.2.0_darwin_arm64.tar.gz"
-      sha256 "8dc2bd015155d84b799eacf410e0cbb9c98bcf72c17159000e659f4b2fa4589a"
+      url "https://github.com/iamnikolie/exa-cli/releases/download/v0.2.1/exa-cli_0.2.1_darwin_arm64.tar.gz"
+      sha256 "2f8bd25a0844cb9280c8d6177247e02170bec9aa2e937f013ad9fcd59ee6439d"
 
       define_method(:install) do
         bin.install "exa"
@@ -29,15 +29,15 @@ class ExaCli < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/iamnikolie/exa-cli/releases/download/v0.2.0/exa-cli_0.2.0_linux_amd64.tar.gz"
-      sha256 "6595a812ba538425484476c40f4bf7d5c34ae66c56e62f77e34181ce45b230f8"
+      url "https://github.com/iamnikolie/exa-cli/releases/download/v0.2.1/exa-cli_0.2.1_linux_amd64.tar.gz"
+      sha256 "c3a863553644f7997ad898d1dfb6d44d83ae4736b840a27a9df18394f4213958"
       define_method(:install) do
         bin.install "exa"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/iamnikolie/exa-cli/releases/download/v0.2.0/exa-cli_0.2.0_linux_arm64.tar.gz"
-      sha256 "0883028654829ddb1c69a59779c5a51aa394123e6d3e82e5741e3f7d6a96f0a8"
+      url "https://github.com/iamnikolie/exa-cli/releases/download/v0.2.1/exa-cli_0.2.1_linux_arm64.tar.gz"
+      sha256 "4cdee028001e7cdd68c9f3692c11ab585856b3ca5f33abb39c9b3b8e45440a19"
       define_method(:install) do
         bin.install "exa"
       end
