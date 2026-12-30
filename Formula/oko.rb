@@ -5,21 +5,21 @@
 class Oko < Formula
   desc "Browser CLI for coding agents, driving a dedicated Chrome over CDP"
   homepage "https://github.com/iamnikolie/oko"
-  version "0.9.1"
+  version "0.10.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/iamnikolie/oko/releases/download/v0.9.1/oko_0.9.1_darwin_amd64.tar.gz"
-      sha256 "ef4cb6cf3af2857dbd77021c8812217d950a94d19495328f2a6e4cc0630cc82d"
+      url "https://github.com/iamnikolie/oko/releases/download/v0.10.0/oko_0.10.0_darwin_amd64.tar.gz"
+      sha256 "38706a9d5273da69a83fbbcc9da414290006d1cc3ef3963868dfdc788a5844e3"
 
       define_method(:install) do
         bin.install "oko"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/iamnikolie/oko/releases/download/v0.9.1/oko_0.9.1_darwin_arm64.tar.gz"
-      sha256 "c1f2661c935f8599370303d984ca5f22ac4473889c7be64c4e69c60c3213a284"
+      url "https://github.com/iamnikolie/oko/releases/download/v0.10.0/oko_0.10.0_darwin_arm64.tar.gz"
+      sha256 "722629dd83f5db91dc2ae0ca8f355b6cd8ef793239ee9fd3d345a14b23a90078"
 
       define_method(:install) do
         bin.install "oko"
@@ -29,15 +29,15 @@ class Oko < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/iamnikolie/oko/releases/download/v0.9.1/oko_0.9.1_linux_amd64.tar.gz"
-      sha256 "a6889ef6407b0ffbe17dc244701e0435f0f9ed5f2c0df1b326e178e9e791c23c"
+      url "https://github.com/iamnikolie/oko/releases/download/v0.10.0/oko_0.10.0_linux_amd64.tar.gz"
+      sha256 "ced50f0268de2d26ba9a81f1c4da1630a6e57d273415c7cf748d296a46e9e177"
       define_method(:install) do
         bin.install "oko"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/iamnikolie/oko/releases/download/v0.9.1/oko_0.9.1_linux_arm64.tar.gz"
-      sha256 "3e0861f491f893c4d0e287008afc53dcb1902858fcb094a1919ac0764b1f1ab6"
+      url "https://github.com/iamnikolie/oko/releases/download/v0.10.0/oko_0.10.0_linux_arm64.tar.gz"
+      sha256 "baad7e9bf957a72cc2a4f6844ad9c93bada5e9ef69ee508fd18d0a75b3eb77f7"
       define_method(:install) do
         bin.install "oko"
       end
